@@ -11,6 +11,8 @@ RO向けの非公式Windowsツールです。初期版には、RO_AX本体とボ
 | ランタイム同梱版 | `RO_AX-initial-win-x64.zip` | ZIPを展開して起動 |
 | 軽量版 | `RO_AX-initial-lite-win-x64.zip` | .NET 10 Desktop Runtime（x64）が必要 |
 
+[Microsoft公式 .NET 10 Desktop Runtime ダウンロード](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) で「.NET デスクトップ ランタイム」の Windows インストーラー **x64** を選んでください。
+
 ## 使い方
 
 1. ZIPをフォルダーに展開し、`RO_AX.exe` を起動します。
