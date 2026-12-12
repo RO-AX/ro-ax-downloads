@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RO_AX | ラグナロクオンライン向け Windows ツール</title>
+<meta name="description" content="ラグナロクオンラインのウィンドウ枠を外し、指定したモニター全体に表示するWindows向けツール。">
+<style>
+/* Hallmark v2 · redesign: full · custom palette · release index with live comparison
+   Critique: visitors need a clear download and a catalog that stays readable as releases grow. */
+:root {
+  --paper:#f5f5ef; --ink:#181b14; --muted:#50574a; --line:#b9beb3;
+  --lime:#dbf475; --surface:#e3e8dd; --screen:#26362d; --grid:#819882;
+  --white:#fff; --focus:#405a0f; --font:"Yu Gothic UI","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+}
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.75 var(--font) }
+.wrap { width:min(1120px,calc(100% - 3rem)); margin-inline:auto }
+header { border-bottom:1px solid var(--line) }
+header .wrap, footer .wrap { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding-block:1rem }
+nav { display:flex; gap:.5rem 1.25rem; flex-wrap:wrap }
+a { color:inherit; text-underline-offset:.23em }
+a:hover { text-decoration-thickness:2px }
+:focus-visible { outline:3px solid var(--focus); outline-offset:4px }
+.brand { font-size:1.5rem; font-weight:900; text-decoration:none; white-space:nowrap }
+.hero { background:var(--lime); border-bottom:1px solid var(--ink); padding-block:clamp(2.25rem,6vw,5rem) }
+.hero .wrap { display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,1fr); align-items:center; gap:clamp(1.75rem,5vw,4rem) }
+h1,h2,h3,p,figure { margin:0 }
+h1,h2 { min-width:0; overflow-wrap:break-word; line-height:1.2 }
+h1 { font-size:clamp(2.3rem,4.6vw,4.35rem); letter-spacing:-.045em }
+h2 { font-size:clamp(1.75rem,3.2vw,2.75rem) }
+.hero p { max-width:31em; margin-block:1.25rem }
+.action { display:inline-flex; align-items:center; padding:.7rem 1rem; min-height:3rem; background:var(--ink); color:var(--white); font-weight:750; text-decoration:none }
+.action:hover { background:var(--screen) }
+.meta { display:block; margin-top:.65rem; font-size:.9rem; color:var(--muted) }
+.preview { display:grid; gap:.7rem; max-width:530px; margin-inline:auto; width:100% }
+.area { display:grid; place-items:center; aspect-ratio:16/9; background:var(--surface); border:1px solid var(--ink); overflow:clip }
+.content { display:grid; padding:.75rem; place-items:center; height:100%; width:100%; color:var(--white); background-color:var(--screen); background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px); background-size:12.5% 25% }
+.content span { background:var(--screen); padding:.35rem .7rem; border:1px solid var(--white) }
+.preview:has(#window:checked) .content { width:72%; height:73%; outline:6px solid var(--ink); outline-offset:0 }
+.mode { padding:0; margin:0; border:0; display:flex; flex-wrap:wrap; gap:.6rem 1rem }
+.mode legend { padding:0; margin-bottom:.3rem; font-size:.875rem }
+.mode label { display:inline-flex; align-items:center; gap:.35rem; min-height:44px; cursor:pointer }
+.mode input { accent-color:var(--screen); width:1.1rem; height:1.1rem; margin:0 }
+figcaption { font-size:.875rem }
+.section { padding-block:clamp(2.5rem,6vw,4.5rem); border-bottom:1px solid var(--line) }
+.section .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:1.5rem 3rem }
+.section h2 + p, .section p + p { margin-top:.65rem }
+dl,ol { margin:0 }
+.row { border-top:1px solid var(--line); padding-block:1rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:.3rem 1.3rem }
+dt { font-weight:750 }
+dd { margin:0 }
+dd a { display:inline-block; margin-top:.35rem; font-weight:700 }
+ol { padding-inline-start:1.5rem }
+li { padding:.4rem 0 .75rem .25rem }
+details { border-top:1px solid var(--line); padding:.8rem 0 }
+details p { margin-top:.6rem }
+summary { min-height:44px; cursor:pointer; font-weight:700; align-content:center }
+footer { background:var(--surface) }
+@media (max-width:760px) {
+  .hero .wrap, .section .wrap { grid-template-columns:minmax(0,1fr) }
+  .wrap { width:calc(100% - 2rem) }
+  header .wrap,footer .wrap { flex-wrap:wrap }
+}
+@media (max-width:460px) { .row { grid-template-columns:minmax(0,1fr) } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">RO_AX</a>
+  <nav aria-label="ページ内メニュー"><a href="#download">配布版</a><a href="#plugins">プラグイン</a><a href="#start">導入手順</a><a href="#faq">FAQ</a></nav>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="title"><div class="wrap">
+  <div>
+    <h1 id="title">ROを、選んだ<br>画面いっぱいに。</h1>
+    <p>ラグナロクオンラインのウィンドウ枠を外し、指定したモニター全体に表示できます。</p>
+    <a class="action" href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.1.1/RO_AX-initial-win-x64.zip">Windows版をダウンロード</a>
+    <span class="meta">v0.1.1 ／ x64 ／ ランタイム同梱 ／ 45.6 MB</span>
+  </div>
+  <figure class="preview">
+    <div class="area" aria-hidden="true"><div class="content"><span>ゲーム表示領域</span></div></div>
+    <fieldset class="mode"><legend>表示方法を切り替える</legend>
+      <label><input type="radio" name="display" id="window">ウィンドウ</label>
+      <label><input type="radio" name="display" id="borderless" checked>ボーダーレス</label>
+    </fieldset>
+    <figcaption>図の外枠がモニターの表示範囲です。ゲーム画面は模式図です。</figcaption>
+  </figure>
+</div></section>
+<section class="section" id="download"><div class="wrap">
+  <div><h2>配布版を選ぶ</h2><p>どちらもボーダーレス化プラグインを同梱しています。</p><p><a href="https://github.com/RO-AX/ro-ax-downloads/releases">更新履歴と過去の配布版</a></p></div>
+  <dl>
+    <div class="row"><dt>ランタイム同梱版</dt><dd>.NET の個別インストールは不要です。<br><a href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.1.1/RO_AX-initial-win-x64.zip">同梱版 ZIP をダウンロード（45.6 MB）</a></dd></div>
+    <div class="row"><dt>軽量版</dt><dd><a href="https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0">.NET 10 デスクトップ ランタイム</a>（Windows x64）が必要です。<br><a href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.1.1/RO_AX-initial-lite-win-x64.zip">軽量版 ZIP をダウンロード（492 KB）</a></dd></div>
+  </dl>
+</div></section>
+<section class="section" id="plugins"><div class="wrap">
+  <div><h2>プラグイン</h2><p>公開済みのプラグインと入手方法を確認できます。</p></div>
+  <dl>
+    <div class="row"><dt>ボーダーレス化</dt><dd>ウィンドウ枠を取り除き、選んだモニター全体にROを表示します。<br><a href="#download">本体に同梱</a></dd></div>
+  </dl>
+</div></section>
+<section class="section" id="start"><div class="wrap">
+  <h2>導入手順</h2>
+  <ol>
+    <li>ダウンロードしたZIPを右クリックし、「すべて展開」を選びます。</li>
+    <li>展開先の <code>RO_AX.exe</code> を開きます。<code>plugins</code> フォルダーは実行ファイルと同じ場所に置いてください。</li>
+    <li>「機能・設定」でボーダーレス化の設定を開き、ROを表示するモニターを指定します。</li>
+  </ol>
+</div></section>
+<section class="section" id="faq"><div class="wrap">
+  <h2>よくある質問</h2>
+  <div>
+    <details><summary>軽量版を起動できないときは？</summary><p>.NET 10 デスクトップ ランタイムの Windows x64 版が入っているか確認してください。同梱版も利用できます。</p></details>
+    <details><summary>初回起動時に警告が出たら？</summary><p>Windows SmartScreen が警告を表示する場合があります。配布元やファイルに不明な点がある場合は実行を中止してください。</p></details>
+    <details><summary>ゲーム運営元の公式ツールですか？</summary><p>RO_AX は有志による非公式ツールです。ご利用の前にゲームの利用規約をご確認ください。</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>RO_AX ／ 非公式ツール</span><a href="https://github.com/RO-AX/ro-ax-downloads/releases/latest">GitHubで最新の公開版を確認</a></div></footer>
+</body></html>
