@@ -74,21 +74,19 @@ footer { background:var(--surface) }
 <main id="top">
 <section class="hero" aria-labelledby="title"><div class="wrap">
   <div>
-    <h1 id="title">ROのボーダーレス化</h1>
-    <p>毎回ずれるウィンドウ位置や、邪魔なタイトルバーが気になるときに。表示先モニターを指定して、枠なしでROを表示します。</p>
+    <h1 id="title">RO向け機能を、<br>プラグインで追加。</h1>
+    <p>RO_AXは、ラグナロクオンライン向けの各種プラグインをまとめて利用・管理するWindows用ツールです。本体がプラグインの読み込みや設定の保存を担い、必要な機能を追加して使えます。</p>
     <a class="action" href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.1.1/RO_AX-initial-win-x64.zip">Windows版をダウンロード</a>
     <span class="meta">v0.1.1 ／ x64 ／ ランタイム同梱 ／ 45.6 MB</span>
   </div>
-  <figure class="preview">
-    <div class="area" aria-hidden="true"><div class="content"><span>ゲーム表示領域</span></div></div>
-    <fieldset class="mode"><legend>表示方法を切り替える</legend>
-      <label><input type="radio" name="display" id="window">ウィンドウ</label>
-      <label><input type="radio" name="display" id="borderless" checked>ボーダーレス</label>
-    </fieldset>
-    <figcaption>図の外枠がモニターの表示範囲です。ゲーム画面は模式図です。</figcaption>
-  </figure>
+  <div class="intro"><h2>本体から、必要な機能へ。</h2><p>本体を導入し、使いたいプラグインを追加。それぞれの設定や操作を、一つの管理画面から利用できます。</p><a href="#core">本体の機能を見る</a><br><a href="#plugins">プラグインを見る</a></div>
 </div></section>
-<section class="section" id="download"><div class="wrap">
+<section class="section" id="core"><div class="wrap">
+<div><h2>本体でできること</h2><p>ROウィンドウを検出し、プラグインが動くための共通の仕組みを提供します。</p></div>
+<dl>
+<div class="row"><dt>ROの基本情報を確認</dt><dd>起動中のROを検出し、ウィンドウ名・位置・描画領域などを表示します。</dd></div>
+<div class="row"><dt>プラグインを管理</dt><dd>プラグインの読み込みと設定の保存を行い、各機能の操作画面をまとめて提供します。</dd></div>
+</dl></div></section><section class="section" id="download"><div class="wrap">
   <div><h2>配布版を選ぶ</h2><p>どちらもボーダーレス化プラグインを同梱しています。</p><p><a href="https://github.com/RO-AX/ro-ax-downloads/releases">更新履歴と過去の配布版</a></p></div>
   <dl>
     <div class="row"><dt>ランタイム同梱版</dt><dd>.NET の個別インストールは不要です。<br><a href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.1.1/RO_AX-initial-win-x64.zip">同梱版 ZIP をダウンロード（45.6 MB）</a></dd></div>
@@ -98,18 +96,32 @@ footer { background:var(--surface) }
 <section class="section" id="plugins"><div class="wrap">
   <div><h2>プラグイン</h2><p>公開済みのプラグインと入手方法を確認できます。</p></div>
   <dl>
-    <div class="row"><dt>ボーダーレス化</dt><dd>ウィンドウ枠を取り除き、選んだモニター全体にROを表示します。<br><a href="#download">本体に同梱</a></dd></div>
+    <div class="row"><dt>ボーダーレス化</dt><dd>毎回ずれるウィンドウ位置や、邪魔なタイトルバーが気になるときに。表示先モニターを指定し、枠なしでROを表示します。<br><a href="#download">本体に同梱</a></dd></div>
   </dl>
 </div></section>
-<section class="section" id="start"><div class="wrap">
+<section class="section"><div class="wrap"><div><h2>ボーダーレス化の表示例</h2><p>同梱プラグインの表示範囲を切り替えて確認できます。</p></div>  <figure class="preview">
+    <div class="area" aria-hidden="true"><div class="content"><span>ゲーム表示領域</span></div></div>
+    <fieldset class="mode"><legend>表示方法を切り替える</legend>
+      <label><input type="radio" name="display" id="window">ウィンドウ</label>
+      <label><input type="radio" name="display" id="borderless" checked>ボーダーレス</label>
+    </fieldset>
+    <figcaption>図の外枠がモニターの表示範囲です。ゲーム画面は模式図です。</figcaption>
+  </figure></div></section><section class="section" id="start"><div class="wrap">
   <h2>導入手順</h2>
   <ol>
     <li>ダウンロードしたZIPを右クリックし、「すべて展開」を選びます。</li>
     <li>展開先の <code>RO_AX.exe</code> を開きます。<code>plugins</code> フォルダーは実行ファイルと同じ場所に置いてください。</li>
-    <li>「機能・設定」でボーダーレス化の設定を開き、ROを表示するモニターを指定します。</li>
+    <li>管理画面の「機能・設定」から、導入したプラグインの設定を行います。</li>
   </ol>
 </div></section>
-<section class="section" id="faq"><div class="wrap">
+<section class="section" id="extensions"><div class="wrap">
+<div><h2>基本拡張パック</h2><p>構成検討中</p><p>追加プラグインが利用する、情報取得・データ整備・計算の共通機能をまとめる予定です。</p></div>
+<dl>
+<div class="row"><dt>情報の取得</dt><dd>通信取得、ゲーム情報、メモリ解析</dd></div>
+<div class="row"><dt>データの読み取り・更新</dt><dd>クライアントデータ取得、ゲームデータ更新</dd></div>
+<div class="row"><dt>共通の計算</dt><dd>計算（テスト版）</dd></div>
+<div class="row"><dt>疑似オーバーレイ</dt><dd>単独配布を検討中。Basicスキンを利用する場合は、クライアントデータ取得が必要です。</dd></div>
+</dl></div></section><section class="section" id="faq"><div class="wrap">
   <h2>よくある質問</h2>
   <div>
     <details><summary>軽量版を起動できないときは？</summary><p>.NET 10 デスクトップ ランタイムの Windows x64 版が入っているか確認してください。同梱版も利用できます。</p></details>
