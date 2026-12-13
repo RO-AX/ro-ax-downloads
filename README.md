@@ -10,7 +10,8 @@ Windows x64 用です。本体は機能が同じなので、どちらか一方�
 |---|---|---|
 | 本体・ランタイム同梱版 | 初めての方におすすめ。展開して起動できます。 | [ZIP・47.9 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-initial-win-x64.zip) |
 | 本体・軽量版 | .NET 10 Desktop Runtime（x64）が必要です。 | [ZIP・584.5 KB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-initial-lite-win-x64.zip) |
-| フルパック | ランタイム同梱の本体と全15プラグイン。userdata は空です。 | [ZIP・48.6 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-full-win-x64.zip) |
+| フルパック・ランタイム同梱版 | ランタイム同梱の本体と全15プラグイン。userdata は空です。 | [ZIP・48.6 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-full-win-x64.zip) |
+| フルパック・軽量版 | 軽量版の本体と全15プラグイン。.NET 10 Desktop Runtime（x64）が必要です。userdata は空です。 | [ZIP・1.3 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-full-lite-win-x64.zip) |
 | 基本拡張プラグイン | 通信取得、ゲーム情報、メモリ解析、クライアントデータ取得、ゲームデータ更新、計算の6種類。本体は別途必要です。 | [ZIP・447.7 KB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-basic-plugins.zip) |
 
 [.NET 10（Microsoft）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) · [SHA-256一覧](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/SHA256SUMS.txt)
