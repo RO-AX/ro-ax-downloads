@@ -83,6 +83,17 @@ footer { background:var(--surface) }
 .catalog td:before{content:attr(data-col);font-size:.84rem;color:#435c48;font-weight:700}
 }
 </style>
+<style>
+.section .comparison {display:block}
+.comparison-panels {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:1rem}
+.comparison-panel {margin:0;padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.comparison-panel figcaption {margin:0 0 .65rem;color:var(--ink);font-weight:750;font-size:1rem}
+.comparison-panel p {margin:.75rem 0 0;color:var(--ink)}
+.monitor {position:relative;display:grid;place-items:center;aspect-ratio:16/8;border:2px solid #78939f;background:#263840;border-radius:5px;overflow:hidden}
+.monitor span {display:grid;place-items:center;background:#bce7d6;color:#142d26;font-weight:700;width:100%;height:100%}
+.windowed span {width:62%;height:69%;border:3px solid #d8e5ea;border-top:18px solid #d8e5ea;border-radius:4px}
+@media(max-width:620px){.comparison-panels {grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -125,14 +136,14 @@ footer { background:var(--surface) }
 <tr><th scope="row">左クリック連続</th><td data-col="機能">ROが前面の間に左クリックを連続入力</td><td data-col="必須プラグイン">なし</td><td data-col="任意連携・補足">状態表示は疑似オーバーレイ</td><td data-col="ダウンロード"><a class="zip" aria-label="左クリック連続 ZIP" href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-RapidClickPlugin.zip">ZIP ↓　15.3 KB</a></td></tr>
 <tr><th scope="row">ボーダーレス化</th><td data-col="機能">ウィンドウ枠を外して表示</td><td data-col="必須プラグイン">なし</td><td data-col="任意連携・補足">本体に同梱</td><td data-col="ダウンロード"><a class="zip" aria-label="ボーダーレス化 ZIP" href="https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-BorderlessPlugin.zip">ZIP ↓　11.3 KB</a></td></tr>
 </tbody></table></div></div></section>
-<section class="section"><div class="wrap"><div><h2>ボーダーレス化の表示例</h2><p>同梱プラグインの表示範囲を切り替えて確認できます。</p></div>  <figure class="preview">
-    <div class="area" aria-hidden="true"><div class="content"><span>ゲーム表示領域</span></div></div>
-    <fieldset class="mode"><legend>表示方法を切り替える</legend>
-      <label><input type="radio" name="display" id="window">ウィンドウ</label>
-      <label><input type="radio" name="display" id="borderless" checked>ボーダーレス</label>
-    </fieldset>
-    <figcaption>図の外枠がモニターの表示範囲です。ゲーム画面は模式図です。</figcaption>
-  </figure></div></section><section class="section" id="start"><div class="wrap">
+<section class="section" aria-labelledby="compare"><div class="wrap comparison">
+<h2 id="compare">ボーダーレス化の表示例</h2>
+<div class="comparison-panels">
+<figure class="comparison-panel"><figcaption>ウィンドウ</figcaption><div class="monitor windowed" aria-hidden="true"><span>ゲーム画面</span></div><p>タイトルバーと枠が表示されます。</p></figure>
+<figure class="comparison-panel"><figcaption>ボーダーレス</figcaption><div class="monitor borderless" aria-hidden="true"><span>ゲーム画面</span></div><p>枠を外し、選んだモニターいっぱいに表示します。</p></figure>
+</div>
+</div></section>
+<section class="section" id="start"><div class="wrap">
   <h2>導入手順</h2>
   <ol>
     <li>ダウンロードしたZIPを右クリックし、「すべて展開」を選びます。</li>
