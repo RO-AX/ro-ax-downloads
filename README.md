@@ -1,22 +1,22 @@
-# RO_AX（Auxiliary Extension）　v0.2.2
+# RO_AX（Auxiliary Extension）　v0.2.3
 
 RO向けの非公式Windowsツールです。本体にリアルタイム配信とDB管理を追加しました。ゲーム情報・MSG・スキルディレイは、通信のDB保存を待たずに新着データを受け取れます。
 
 ## 本体と基本拡張パック
 
-Windows x64 用です。フルパック・基本拡張パックは旧版を含むため、導入後に本体とゲーム情報プラグインを v0.2.2 に更新してください。本体は機能が同じなので、どちらか一方を選んでください。両方にボーダーレス化が付属します。
+Windows x64 用です。フルパック・基本拡張パックは旧版を含むため、導入後に本体を v0.2.3 に、ゲーム情報プラグインを v0.2.2 に更新してください。本体は機能が同じなので、どちらか一方を選んでください。両方にボーダーレス化が付属します。
 
 | 配布物 | 内容・条件 | ダウンロード |
 |---|---|---|
-| 本体・ランタイム同梱版 | 初めての方におすすめ。展開して起動できます。 | [ZIP・47.9 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.2/RO_AX-initial-win-x64.zip) |
-| 本体・軽量版 | .NET 10 Desktop Runtime（x64）が必要です。 | [ZIP・599.2 KB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.2/RO_AX-initial-lite-win-x64.zip) |
+| 本体・ランタイム同梱版 | 初めての方におすすめ。展開して起動できます。 | [ZIP・47.9 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.3/RO_AX-initial-win-x64.zip) |
+| 本体・軽量版 | .NET 10 Desktop Runtime（x64）が必要です。 | [ZIP・599.2 KB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.3/RO_AX-initial-lite-win-x64.zip) |
 | フルパック・ランタイム同梱版 | ランタイム同梱の本体と全15プラグイン。userdata は空です。 | [ZIP・48.6 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-full-win-x64.zip) |
 | フルパック・軽量版 | 軽量版の本体と全15プラグイン。.NET 10 Desktop Runtime（x64）が必要です。userdata は空です。 | [ZIP・1.3 MB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-full-lite-win-x64.zip) |
 | 基本拡張プラグイン | 通信取得、ゲーム情報、メモリ解析、クライアントデータ取得、ゲームデータ更新、計算の6種類。本体は別途必要です。 | [ZIP・447.7 KB](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.0/RO_AX-basic-plugins.zip) |
 
-[.NET 10（Microsoft）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) · [SHA-256一覧](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.2/SHA256SUMS.txt)
+[.NET 10（Microsoft）](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) · [プラグイン開発キット](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.3/RO_AX-PluginSDK.zip) · [本体・SDKのSHA-256一覧](https://github.com/RO-AX/ro-ax-downloads/releases/download/v0.2.3/SHA256SUMS.txt)
 
-旧版から更新する場合は RO_AX を終了し、userdata をバックアップしてください。本体とゲーム情報プラグインを v0.2.2 に更新してください。
+旧版から更新する場合は RO_AX を終了し、userdata をバックアップしてください。本体を v0.2.3 に、ゲーム情報プラグインを v0.2.2 に更新してください。
 
 追加する ZIP を展開し、中の plugins フォルダーを RO_AX.exe と同じ場所にコピーして統合します。既存の plugins と userdata は削除しないでください。
 
